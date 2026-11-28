@@ -23,7 +23,7 @@ const Todo = () => {
 
   const addItem = () => {
     if (!inputData) {
-      alert("please fill somethhing");
+      alert("Please type something first.");
     }
     else if(inputData &&  toggleButton ) {
       setItems(
