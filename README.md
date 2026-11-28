@@ -5,7 +5,7 @@ Basic Todo list project using react
 
 - Add an item with the + button
 - Edit an item in place (the input switches to edit mode)
-- Delete one item, or clear the whole list with "Remove all"
+- Delete one item, or clear the whole list with the "CHECKLIST" button
 - The list is saved to `localStorage`, so it survives a page reload
 
 ## Run it
