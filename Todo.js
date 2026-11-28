@@ -34,7 +34,7 @@ const Todo = () => {
           return curElem
         })
       )
-      setInputData([])
+      setInputData("")
       setIsEditItem(null)
       setToggleButton(false)
     }
