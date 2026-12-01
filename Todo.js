@@ -89,6 +89,9 @@ const Todo = () => {
             placeholder= "   📝   Add Items here"
             value={inputData}
             onChange={(event) => setInputData(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === "Enter") addItem();
+            }}
           />
           {toggleButton ? <FontAwesomeIcon
             icon={faEdit}
