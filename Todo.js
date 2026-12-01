@@ -22,7 +22,7 @@ const Todo = () => {
   const [toggleButton, setToggleButton] = useState(false)
 
   const addItem = () => {
-    if (!inputData) {
+    if (!inputData.trim()) {
       alert("Please type something first.");
     }
     else if(inputData &&  toggleButton ) {
