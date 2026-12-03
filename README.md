@@ -3,7 +3,7 @@ Basic Todo list project using react
 
 ## Features
 
-- Add an item with the + button
+- Add an item with the + button or the Enter key (blank items are ignored)
 - Edit an item in place (the input switches to edit mode)
 - Delete one item, or clear the whole list with the "CHECKLIST" button
 - The list is saved to `localStorage`, so it survives a page reload
