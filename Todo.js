@@ -3,11 +3,10 @@ import "./style.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEdit, faPlus, faTrash } from "@fortawesome/free-solid-svg-icons";
 
-//  get local storage function for not only setting items but also getting
+// read the saved list from localStorage
 
 const getlocalData = () => {
   const lists = localStorage.getItem("mytodolist");
-  //  console.log(JSON.parse(lists));
   if (lists) {
     return JSON.parse(lists);
   } else {
@@ -72,9 +71,8 @@ const Todo = () => {
   const removeAll = () => {
     setItems([]);
   };
-  // adding local storage usiing useeffect
+  // adding local storage using useeffect
   useEffect(() => {
-    // if(items.length)
     localStorage.setItem("mytodolist", JSON.stringify(items));
   }, [items]);
 
